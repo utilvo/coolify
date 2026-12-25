@@ -7,7 +7,7 @@
 
 services:
   utilvo-pdf:
-    image: ghcr.io/utilvo/utilvo-pdf:1.0.0
+    image: ghcr.io/utilvo/utilvo-pdf:2.0.0
     environment:
       - SERVICE_URL_UTILVO_PDF_8080
       - DISABLE_IPV6=${DISABLE_IPV6:-false}
